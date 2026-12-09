@@ -1,0 +1,110 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.myPhoto {
+  border-radius: 50%;
+  object-fit: cover;
+  width: 350px;
+  max-width: 100%;
+  aspect-ratio: 1/1;
+  border: 1px solid rgb(222, 142, 142);
+}
+body {
+  background-color: black;
+}
+@keyframes fadeInFromCorner {
+  from {
+    opacity: 0;
+    transform: scale(0.5); /* يبدأ بحجم صغير */
+  }
+  to {
+    opacity: 1;
+    transform: scale(1); /* يصل لحجمه الطبيعي */
+  }
+}
+
+.blob-wrapper {
+  /* تحديد نقطة بداية التمدد (الزاوية العلوية اليسرى) */
+  transform-origin: top left;
+  animation: fadeInFromCorner 0.8s ease-out forwards;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+}
+.MainDiv {
+  display: flex;
+  gap: 10%;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+.linkedin,
+.github,
+.Telegram {
+  border: 2px solid white;
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  gap: 5px;
+  height: 100%;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100px;
+  margin: 6px;
+  padding: 6px;
+  padding-inline: 20px;
+  font: icon;
+}
+
+.myLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 10px;
+  align-items: flex-start;
+  flex-direction: row-reverse;
+}
+
+.Texts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 100%;
+}
+@media (max-width: 600px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 100vh;
+    margin-top: 10%;
+  }
+  .myLinks {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  .MainDiv {
+    display: flex;
+    gap: 25px;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+  }
+  .myPhoto {
+    width: 220px;
+    height: 220px;
+  }
+}
