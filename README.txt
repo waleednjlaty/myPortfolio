@@ -1,0 +1,1 @@
+Open index.html with VS Code Live Server. Main styles: css/style.css. Responsive rules: css/responsive.css. The hero background is included locally in assets/images/cosmic-hero.jpg. Replace sample social links, GitHub URL and email before publishing.
